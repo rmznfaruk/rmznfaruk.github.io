@@ -10,7 +10,7 @@ My presentation is about **how deepfakes work**. I chose this topic because it s
 
 ## Slides
 
-My slides will be available here as a PDF one day before my presentation.
+[Download the slides (PDF)]({{ '/slides.pdf' | relative_url }})
 
 
 
